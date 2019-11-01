@@ -1,9 +1,15 @@
-Welcome to the unsplashcl wiki!
+# Welcome to the unsplashcl wiki!
 
 UnsplashCL during development would be separated into two parts
-1. unsplash-interactor
+
+## unsplash-interactor
+
 This module would be used to interact with [https://unsplash.com](https://unsplash.com), manage local data(downloads, uploads, lists), manage online data on source website to manage account data, likes etc.
-2. desktop-interactor
+
+## desktop-interactor
+
 This module would be used to interact with desktop i.e different OSes like Linux, Windows, OSX, and desktop-managers like Gnome, KDE, Unity etc., to change wallpapers, and live-wallpapers when extended. This library can be separated later as a python-module.
-3. unsplash-entry
+
+## unsplash-entry
+
 This module would have the user-interface of `unsplashcl` app. The Argparse/Click command-line interface's code would interact with `unsplash-interactor` and `desktop-interactor`.
