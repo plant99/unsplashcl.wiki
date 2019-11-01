@@ -1,0 +1,1 @@
+This module would have the user-interface of `unsplashcl` app. The Argparse/Click command-line interface's code would interact with `unsplash-interactor` and `desktop-interactor` and only be used for I/O purposes.
