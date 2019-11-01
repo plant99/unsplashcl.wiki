@@ -1,6 +1,6 @@
 # Welcome to the unsplashcl wiki!
 
-UnsplashCL during development would be separated into two parts
+UnsplashCL during development would be separated into three parts
 
 ## [unsplash-interactor](https://github.com/plant99/unsplashcl/wiki/unsplash-interactor)
 
