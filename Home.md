@@ -21,7 +21,7 @@ This module would have the user-interface of `unsplashcl` app. The Argparse/Clic
 
 - We'll use pypi to deploy our application for 0.1.0 release
 - `unsplashcl` would use OAuth to authenticate an user. [This](https://docs.authlib.org/en/stable/) library can be used to implement an OAuth client.
-- Every installation of CLI would have a different API access key(which the users have to get from the website, else service has to be paid 🤒), we can provide user with a config option.
+- Every installation of CLI would have a different API access key(which the users have to get from the website, else the service has to be paid 🤒), we can provide user with a config option.
 
 ## usage
 
