@@ -15,7 +15,7 @@ This module would be used to interact with desktop i.e different OSes like Linux
 This module would have the user-interface of `unsplashcl` app. The Argparse/Click command-line interface's code would interact with `unsplash-interactor` and `desktop-interactor` and only be used for I/O purposes.
 
 
-# Final list of features to be implemented - A development roadmap
+# List of features to be implemented - A development roadmap
 
 ## setup
 
