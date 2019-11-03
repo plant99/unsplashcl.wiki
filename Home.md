@@ -1,4 +1,4 @@
-# Welcome to the unsplashcl wiki!
+# Welcome to the unsplashcl's development wiki!
 
 UnsplashCL during development would be separated into three parts
 
@@ -38,3 +38,12 @@ Following are some features I've thought of, please to suggest more.
 #### Desktop based
 - changing wallpaper of desktop directly from an url, or file
 - live wallpapers based on categories or randomly(I'm feeling lucky?)
+
+## final product
+> `unsplashcl get [url][image id]`
+
+> `unsplashcl livewp --theme "fire" #live wallpaper`
+
+> `unsplashcl auth`
+
+> `unsplashcl like [url][image id]`
