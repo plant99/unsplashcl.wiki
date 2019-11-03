@@ -38,6 +38,3 @@ Following are some features I've thought of, please to suggest more.
 #### Desktop based
 - changing wallpaper of desktop directly from an url, or file
 - live wallpapers based on categories or randomly(I'm feeling lucky?)
-
-
-PS: _The dot which precedes the title of the talk is purposefully placed, to keep the home document at the top. Don't 'fix' it._
