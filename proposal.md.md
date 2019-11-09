@@ -1,5 +1,5 @@
 # Proposal format
-If you will to participate in DWoC, please submit your proposal with the following template.
+If you will participate in DWoC, please submit your proposal with the following template.
 
 ## Tasks
 Choose to do the task corresponding to a project of interest.
